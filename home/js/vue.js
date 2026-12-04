@@ -1,10 +1,10 @@
-  const app = Vue.createApp({
-   data() {
+const { createApp } = Vue;
+
+createApp({
+  data() {
     return {
-     message: "Hello World!"
-    }
-   }
-  })
-  
-  app.mount('#app')
+      message: 'Hello Vue!'
+    };
+  }
+}).mount('#app');
 
