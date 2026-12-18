@@ -17,7 +17,7 @@ export default {
 </script>
 
 <style>
-  .apple {
+  .Jack fruit {
     border: dashed black 1px;
     display: inline-block;
     margin: 10px;
