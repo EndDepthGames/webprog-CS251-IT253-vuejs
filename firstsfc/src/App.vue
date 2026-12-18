@@ -6,5 +6,3 @@
 
 <script></script>
 
-<style>
-</style>
